@@ -1,0 +1,150 @@
+/* Contenedor principal */
+.main-center {
+  position: relative;
+  width: 1440px;
+  height: 1475px;
+  background: #F2F2F2;
+}
+
+/* Layout */
+.main-layout {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  gap: 24px;
+  position: absolute;
+  width: 695px;
+  height: 297px;
+  left: 358px;
+  top: 64px;
+}
+
+/* Título principal */
+.main-love {
+  width: 695px;
+  height: 84px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 56px;
+  line-height: 84px;
+  color: #252525;
+}
+
+/* Descripción */
+.main-loremipsum {
+  width: 689px;
+  height: 99px;
+  font-family: 'Avenir', sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 33px;
+  text-align: center;
+  color: rgba(37, 37, 37, 0.8);
+}
+
+/* Botón */
+.main-autolayout2 {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 24px 48px;
+  gap: 10px;
+  width: 182px;
+  height: 66px;
+  background: #B22727;
+  border-radius: 36px;
+}
+
+.main-contact {
+  width: 86px;
+  height: 18px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 18px;
+  color: #FFFFFF;
+}
+
+/* Imagen principal */
+.main-image {
+  position: absolute;
+  width: 1312px;
+  height: 526px;
+  left: 64px;
+  top: 504px;
+  
+  background: url(img/.jpg);
+  border-radius: 24px;
+}
+
+/* Lista superior */
+.main-autolayout5 {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 40px 64px;
+  gap: 72px;
+  position: absolute;
+  width: 1048px;
+  height: 191px;
+  left: 196px;
+  top: 417px;
+  background: #FFFFFF;
+  border-radius: 48px;
+}
+
+/* Elementos de lista */
+.main-autolayout6, .main-autolayout11 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  width: 176px;
+  height: 111px;
+}
+
+.main-title1, .main-title2 {
+  font-family: 'Avenir', sans-serif;
+  font-weight: 800;
+  font-size: 24px;
+  line-height: 33px;
+  color: #252525;
+}
+
+.main-rectangle {
+  width: 66px;
+  height: 4px;
+  background: #252525;
+}
+
+.main-lorem {
+  width: 176px;
+  height: 50px;
+  font-family: 'Avenir', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 25px;
+  color: rgba(37, 37, 37, 0.7);
+}
+
+/* Imágenes inferiores */
+.main-bottom-images {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  position: absolute;
+  width: 1313px;
+  height: 344px;
+  left: 64px;
+  top: 1070px;
+}
+
+.main-frame {
+  width: 411px;
+  height: 344px;
+  background: url('imagen.jpg') #FFFFFF;
+  background-size: cover;
+  border-radius: 32px;
+}
